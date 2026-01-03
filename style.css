@@ -1,0 +1,166 @@
+@import url("https://fonts.googleapis.com/css2?family=Bree+Serif&family=Caveat:wght@400;700&family=Lobster&family=Monoton&family=Open+Sans:ital,wght@0,400;0,700;1,400;1,700&family=Playfair+Display+SC:ital,wght@0,400;0,700;1,700&family=Playfair+Display:ital,wght@0,400;0,700;1,700&family=Bree Serif:ital,wght@0,400;0,700;1,400;1,700&family=Source+Sans+Pro:ital,wght@0,400;0,700;1,700&family=Work+Sans:ital,wght@0,400;0,700;1,700&display=swap");
+
+.bg-container {
+    background-color: #ffffff;
+    height: 100vh;
+    background-size: cover;
+}
+
+.designfiles-heading {
+    color: #183b56;
+    font-size: 26px;
+    padding: 10px;
+    font-family: "Bree Serif";
+    font-weight: 500;
+}
+
+.sunrise-home-page-heading {
+    color: #183b56;
+    font-size: 20px;
+    padding: 10px;
+    font-family: "Bree Serif";
+}
+
+
+.bg-image {
+    background-image: url("https://assets.ccbp.in/frontend/static-website/flats-list-bg.png");
+    height: 100vh;
+    background-size: cover;
+}
+
+.home-page-card {
+    background-color: #ffffff;
+    background-size: cover;
+    border-top-left-radius: 25px;
+    border-top-right-radius: 25px;
+    height: 20vh;
+
+}
+
+.sunrise-Avenue-heading {
+    color: #f19116;
+    font-size: 16px;
+    font-family: "Bree Serif";
+    text-align: center;
+    margin: 15px;
+}
+
+.sunrise-Avenue-para {
+    color: #7b8794;
+    font-size: 12px;
+    font-family: "Bree Serif";
+    text-align: center;
+}
+
+.button-home-page {
+    background-color: #f19116;
+    color: #ffffff;
+    font-family: "Roboto";
+    font-size: 10px;
+    text-align: center;
+    border-width: 0px;
+    padding: 5px;
+    border-radius: 5px;
+    width: 60px;
+    margin: 10px;
+
+}
+
+.flat-list-page-heading {
+    color: #7b8794;
+    font-size: 12px;
+    font-family: "Bree Serif";
+    text-align: center;
+}
+
+.bg-container1 {
+    background-color: black;
+    height: 100vh;
+    background-size: cover;
+    padding: 5px;
+}
+
+.sunrise-Avenue-heading1 {
+    color: #f19116;
+    font-size: 22px;
+    font-family: "Bree Serif";
+    margin: 12px;
+
+
+}
+
+.sunrise-avenue-card1 {
+    background-color: #ffffff;
+    background-size: cover;
+    border-radius: 10px;
+    height: 25vh;
+    margin: 12px;
+}
+
+.sunrise-avenue-card1-image {
+    height: 25vh;
+    width: 70px;
+    border-radius: 10px;
+}
+
+.bhk-heading {
+    color: #0f0e46;
+    font-size: 22px;
+    font-family: "Bree Serif";
+    font-weight: bold;
+}
+
+.spacing {
+    padding: 8px;
+}
+
+.bhk-para {
+    color: #7b8794;
+    font-size: 12px;
+    font-family: "Bree Serif";
+}
+
+.button-back {
+    background-color: #f19116;
+    color: #ffffff;
+    font-family: "Roboto";
+    font-size: 10px;
+    text-align: center;
+    border-width: 0px;
+    padding: 5px;
+    border-radius: 3px;
+    width: 60px;
+    margin: 12px;
+}
+
+.bg-threebhk-image {
+    height: 40vh;
+    width: 100vw;
+}
+
+.bg-color-black {
+    background-color: black;
+    background-size: cover;
+
+}
+
+.rs-heading {
+    color: #f19116;
+    font-size: 22px;
+    font-family: "Bree Serif";
+}
+
+.spacing1 {
+    padding: 15px;
+}
+
+.location-icon {
+    height: 25px;
+}
+
+.threebhk-para {
+    color: #ffffff;
+    font-size: 12px;
+    font-family: "Bree Serif";
+    padding: 3px;
+}
